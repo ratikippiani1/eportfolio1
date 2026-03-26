@@ -1,0 +1,319 @@
+/* SERIES PAGE */
+    .hero {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 88px 40px 44px;
+    }
+    .eyebrow {
+      font-size: 9px;
+      letter-spacing: 0.35em;
+      color: var(--muted);
+      margin-bottom: 18px;
+      display: block;
+    }
+    .title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(52px, 7vw, 88px);
+      line-height: 0.93;
+    }
+    .title em { color: var(--gold); font-style: italic; display: block; }
+    .gold-rule {
+      width: 0;
+      height: 0.5px;
+      background: rgba(20,18,16,0.18);
+      margin-top: 28px;
+      display: block;
+      transition: width 1.2s 0.3s ease;
+    }
+    .gold-rule.in { width: 60px; opacity: 1; }
+
+    /* ── SECTION RHYTHM ── */
+    .W { margin-top: 44px; }
+    .SP { margin-top: 44px; }
+    .DU { margin-top: 44px; }
+    .gap-s { margin-top: 10px !important; }
+
+    /* PHOTO — full width natural */
+    .W {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+    .W img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+      transition: opacity 1.05s ease, transform 1.1s cubic-bezier(.22,.61,.36,1), box-shadow 0.9s ease;
+    }
+    .W img:hover { box-shadow: 0 16px 48px rgba(20,18,16,0.16); }
+
+    /* SPLIT — tall left + stacked right */
+    .SP {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      align-items: start;
+    }
+    .SP img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+      transition: opacity 1.05s ease, transform 1.1s cubic-bezier(.22,.61,.36,1), box-shadow 0.9s ease;
+    }
+    .SP img:hover { box-shadow: 0 14px 44px rgba(20,18,16,0.14); }
+    .SP-right {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    /* DUO */
+    .DU {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      align-items: start;
+    }
+    .DU img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+      transition: opacity 1.05s ease, transform 1.1s cubic-bezier(.22,.61,.36,1), box-shadow 0.9s ease;
+    }
+    .DU img:hover { box-shadow: 0 14px 44px rgba(20,18,16,0.14); }
+    .DU-right {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    /* Final 3-photo section (10/11/12) — symmetric layout */
+    .DU-3 {
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 6px;
+    }
+    .DU-3 .DU-right { display: contents; }
+    .DU-3 img {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* VIDEO */
+    .vl {
+      max-width: 900px;
+      margin: 12px auto 8px;
+      padding: 0 40px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .vdot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+      animation: vp 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes vp { 0%,100% { opacity:1; } 50% { opacity:0.3; } }
+    .vl span { font-size: 8px; letter-spacing: 0.28em; color: var(--muted); }
+    .VW {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+    .VW video {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: opacity 1.05s ease, transform 1.1s cubic-bezier(.22,.61,.36,1), box-shadow 0.9s ease;
+    }
+    .VW video:hover { box-shadow: 0 16px 48px rgba(20,18,16,0.14); }
+
+    /* TEXT */
+    .tb {
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 40px 40px;
+    }
+    .sn {
+      font-size: 8px;
+      letter-spacing: 0.35em;
+      color: rgba(20,18,16,0.18);
+      margin-bottom: 18px;
+      display: block;
+    }
+    .sb {
+      font-size: 12.5px;
+      line-height: 2.2;
+      color: rgba(20,18,16,0.68);
+      letter-spacing: 0.035em;
+    }
+    .sb p { margin-bottom: 16px; }
+    .sb p:last-child { margin-bottom: 0; }
+
+    /* QUOTE */
+    .qb {
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 0 40px 40px;
+    }
+    .qi {
+      border-top: 0;
+      border-left: 2px solid var(--gold);
+      padding: 14px 0 14px 24px;
+      background: none;
+      box-shadow: none;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.75s ease, box-shadow 0.9s ease, transform 0.9s cubic-bezier(.22,.61,.36,1);
+    }
+    .qi::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255,255,255,0.10);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.9s ease;
+    }
+    .qi:hover {
+      border-left-color: var(--gold);
+      box-shadow: inset 2px 0 8px rgba(80,72,64,0.08);
+      transform: translateY(-1px);
+      transition-delay: 0s, 0.12s, 0.12s;
+    }
+    .qi:hover::before {
+      opacity: 0;
+      transition-delay: 0.1s;
+    }
+    .qka {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-style: italic;
+      color: var(--ink);
+      display: block;
+      margin-bottom: 6px;
+      line-height: 1.5;
+      letter-spacing: 0;
+    }
+    .qen {
+      font-size: 9px;
+      letter-spacing: 0.2em;
+      color: var(--muted);
+    }
+
+    /* CAPTION */
+    .cap {
+      max-width: 900px;
+      margin: 6px auto 0;
+      padding: 0 40px;
+      font-size: 8px;
+      letter-spacing: 0.22em;
+      color: rgba(20,18,16,0.3);
+    }
+
+    .gap-s { margin-top:10px; }
+    .tb-flush { padding-top:0; }
+    .dv-push { margin-top:40px; }
+    /* DIVIDER */
+    .dv {
+      max-width: 900px;
+      margin: 12px auto;
+      padding: 0 40px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .dl { flex: 1; height: 0.5px; background: var(--border); }
+    .dlb { font-size: 8px; letter-spacing: 0.28em; color: rgba(20,18,16,0.18); }
+
+    /* END */
+    .end {
+      max-width: 900px;
+      margin: 48px auto 0;
+      padding: 36px 40px;
+      border-top: 0.5px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .et {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      color: rgba(20,18,16,0.1);
+    }
+    .tags { display: flex; gap: 10px; flex-wrap: wrap; }
+    .tag {
+      font-size: 8px;
+      letter-spacing: 0.2em;
+      color: var(--muted);
+      border: 0.5px solid rgba(20,18,16,0.15);
+      padding: 3px 8px;
+      transition: border-color 0.8s ease, color 0.8s ease, box-shadow 0.8s ease;
+      cursor: default;
+    }
+    .tag:hover { border-color: rgba(124,116,108,0.55); color: rgba(76,70,64,0.82); }
+
+    .tb {
+      margin: 30px auto 34px;
+      padding: 40px 40px;
+      border-left: 0.5px solid transparent;
+      border-top: 0.5px solid transparent;
+      background: none;
+      box-shadow: none;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.8s ease, box-shadow 0.95s ease, transform 0.95s cubic-bezier(.22,.61,.36,1);
+    }
+    .tb::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255,255,255,0.08);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.9s ease;
+    }
+    .tb:hover {
+      border-top-color: rgba(124,116,108,0.28);
+      border-left-color: rgba(124,116,108,0.18);
+      box-shadow: inset 0 2px 6px rgba(80,72,64,0.06), inset 2px 0 4px rgba(80,72,64,0.04);
+      transition-delay: 0s, 0.12s, 0.12s;
+    }
+    .tb:hover::before {
+      opacity: 0;
+      transition-delay: 0.1s;
+    }
+    .sn {
+      color: rgba(20,18,16,0.18);
+      margin-bottom: 18px;
+      text-shadow: none;
+    }
+    .sb { line-height: 2.2; color: rgba(20,18,16,0.68); letter-spacing: 0.035em; }
+    .tag:hover { background-color: transparent; }
+    .W img:hover, .SP img:hover, .DU img:hover, .VW video:hover {
+      box-shadow: 0 -10px 24px rgba(20,18,16,0.10);
+      transform: scale(1.003);
+    }
+
+    @media (max-width: 640px) {
+      .hero, .W, .SP, .DU, .vl, .VW, .tb, .qb, .dv, .end, .cap { padding-left: 20px; padding-right: 20px; }
+      .SP, .DU { grid-template-columns: 1fr; }
+      .DU-3 { grid-template-columns: 1fr; }
+      .DU-3 .DU-right { display: flex; }
+      .DU-3 img { aspect-ratio: auto; object-fit: contain; }
+      .title { font-size: 44px; }
+    }

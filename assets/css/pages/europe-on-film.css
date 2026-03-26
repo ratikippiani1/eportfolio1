@@ -1,0 +1,76 @@
+/* EUROPE — postcard/film strip feel, city blocks */
+    .hero { max-width:860px; margin:0 auto; padding:100px 48px 48px; border-bottom:0.5px solid var(--border); display:flex; justify-content:space-between; align-items:flex-end; gap:32px; }
+    .eyebrow { font-size:8px; letter-spacing:0.4em; color:var(--muted); margin-bottom:16px; display:block; }
+    .title { font-family:'Playfair Display',serif; font-size:clamp(44px,6vw,80px); line-height:0.93; }
+    .title em { color:var(--gold); font-style:italic; display:block; }
+    .hero-sub { font-size:8px; letter-spacing:0.28em; color:var(--muted); line-height:2.4; text-align:right; white-space:nowrap; }
+
+    /* City section header */
+    .city { max-width:860px; margin:56px auto 0; padding:0 48px; }
+    .city-inner { display:flex; align-items:center; gap:20px; margin-bottom:16px; }
+    .city-name { font-family:'Playfair Display',serif; font-size:28px; color:var(--ink); font-style:italic; }
+    .city-line { flex:1; height:0.5px; background:var(--border); }
+    .city-num { font-size:8px; letter-spacing:0.3em; color:rgba(20,18,16,0.2); }
+
+    /* 2-col natural heights */
+    .G2 { max-width:860px; margin:0 auto; padding:0 48px; display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:start; }
+    .G2 img { width:100%; height:auto; display:block; cursor:zoom-in; transition:opacity 0.9s ease,transform 0.9s ease,box-shadow 0.5s; }
+    .G2 img:hover { box-shadow:0 14px 44px rgba(20,18,16,0.12); }
+    .amsterdam-grid img {
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* 1 full */
+    .W { max-width:860px; margin:0 auto; padding:0 48px; }
+    .W img { width:100%; height:auto; display:block; cursor:zoom-in; transition:opacity 0.9s ease,transform 0.9s ease,box-shadow 0.5s; }
+    .W img:hover { box-shadow:0 18px 54px rgba(20,18,16,0.14); }
+    .vienna-feature img { width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center; }
+    .vienna-tail { grid-template-columns: 1fr; }
+    .vienna-tail img { width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center; }
+
+    /* 3-col equal height strip */
+    .G3 { max-width:860px; margin:0 auto; padding:0 48px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; }
+    .G3 img { width:100%; height:220px; object-fit:cover; display:block; cursor:zoom-in; transition:opacity 0.9s ease,transform 0.9s ease,box-shadow 0.5s; }
+    .G3 img:hover { box-shadow:0 12px 36px rgba(20,18,16,0.12); }
+
+    /* Schönbrunn grid: 2x2 equal square crop */
+    .G4 { max-width:860px; margin:0 auto; padding:0 48px; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .G4 img { width:100%; height:260px; object-fit:cover; display:block; cursor:zoom-in; transition:opacity 0.9s ease,transform 0.9s ease,box-shadow 0.5s; }
+    .G4 img:hover { box-shadow:0 12px 36px rgba(20,18,16,0.12); }
+
+    /* Big + small beside */
+        .BIG { max-width:860px; margin:0 auto; padding:0 48px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; align-items:start; gap:10px; align-items:start; }
+    .BIG img { width:100%; height:auto; display:block; cursor:zoom-in; transition:opacity 0.9s ease,transform 0.9s ease,box-shadow 0.5s; }
+    .BIG img:hover { box-shadow:0 14px 44px rgba(20,18,16,0.12); }
+    .BIG-right { display: contents; }
+
+    .G2 { margin-top: 20px; }
+    .G3 { margin-top: 20px; }
+    .G4 { margin-top: 20px; }
+    .W { margin-top: 16px; }
+    .BIG { margin-top: 20px; }
+    .gap-s { margin-top: 4px !important; }
+    .dv { max-width:860px; margin:12px auto; padding:0 48px; display:flex; align-items:center; gap:16px; }
+    .dl { flex:1; height:0.5px; background:var(--border); }
+    .dlb { font-size:8px; letter-spacing:0.28em; color:rgba(20,18,16,0.18); }
+    .end { max-width:860px; margin:48px auto 0; padding:36px 48px; border-top:0.5px solid var(--border); display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px; }
+    .et { font-family:'Playfair Display',serif; font-size:22px; color:rgba(20,18,16,0.08); }
+    .tags { display:flex; gap:10px; flex-wrap:wrap; }
+    .tag { font-size:8px; letter-spacing:0.2em; color:var(--muted); border:0.5px solid rgba(20,18,16,0.15); padding:3px 8px; transition:border-color 0.3s,color 0.3s; cursor:default; }
+    .tag:hover { border-color:var(--gold); color:var(--gold); }
+
+    .tag:hover { background-color: transparent; }
+    .W img:hover, .G2 img:hover, .G3 img:hover, .G4 img:hover, .BIG img:hover {
+      box-shadow: 0 10px 28px rgba(20,18,16,0.10);
+      transform: translateY(-1px) scale(1.004);
+    }
+
+    @media(max-width:680px) {
+      .hero { flex-direction:column; padding:80px 24px 40px; }
+      .city,.G2,.W,.G3,.G4,.BIG,.dv,.end { padding-left:20px; padding-right:20px; }
+      .G2,.G3,.G4 { grid-template-columns:1fr 1fr; }
+          .BIG { max-width:860px; margin:0 auto; padding:0 48px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; align-items:start; }
+      .G3 img,.G4 img { height:160px; }
+    }
